@@ -1,0 +1,100 @@
+/* === Global Reset & Font === */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* === Page Layout === */
+  body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* Gradient background */
+    color: #fff;
+  }
+  
+  /* === Title Styling === */
+  h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  
+  /* === Game Board Styling === */
+  .board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px); /* 3 columns */
+    grid-template-rows: repeat(3, 100px);    /* 3 rows */
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 10px;
+    transition: 0.3s ease;
+  }
+  
+  /* === Individual Cell Styling === */
+  .cell {
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  /* Hover effect to highlight clickable cells */
+  .cell:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+  }
+  
+  /* === Status Text === */
+  .status {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: 500;
+    min-height: 30px;
+  }
+  
+  /* === Reset Button Styling === */
+  .reset-btn {
+    margin-top: 15px;
+    background: #ff4b2b;
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  /* Hover animation for reset button */
+  .reset-btn:hover {
+    background: #ff6a4d;
+    transform: scale(1.05);
+  }
+  
+  /* === Responsive Design for Mobile === */
+  @media (max-width: 600px) {
+    .board {
+      grid-template-columns: repeat(3, 80px);
+      grid-template-rows: repeat(3, 80px);
+    }
+  
+    .cell {
+      width: 80px;
+      height: 80px;
+      font-size: 2rem;
+    }
+  }
+  
